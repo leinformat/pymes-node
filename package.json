@@ -1,0 +1,22 @@
+{
+  "name": "pymes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file .env src/app.js",
+    "dev": "node --watch --env-file .env src/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/client-s3": "3.1042.0",
+    "cors": "2.8.6",
+    "express": "5.2.1",
+    "morgan": "1.10.1",
+    "multer": "^2.1.1",
+    "node-cron": "4.2.1"
+  }
+}
